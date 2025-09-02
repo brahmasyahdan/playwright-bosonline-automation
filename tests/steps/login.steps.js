@@ -3,8 +3,8 @@ import { expect } from '@playwright/test';
 // Fungsi untuk melakukan login
 export async function login(page) {
   // Ambil username dan password langsung dari variabel lingkungan
-  const username = process.env.USERNAME;
-  const password = process.env.PASSWORD;
+  const username = process.env.VALIDUSERNAME;
+  const password = process.env.VALIDPASSWORD;
 
   // Pastikan variabel lingkungan ada, untuk menghindari kesalahan
   if (!username || !password) {
